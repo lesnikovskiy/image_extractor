@@ -1,0 +1,34 @@
+# --- PyInstaller (папки та файли збірки .exe) ---
+build/
+dist/
+*.spec
+*.exe
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# --- Віртуальні середовища ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Робочі файли цього проєкту (щоб випадково не завантажити архіви) ---
+*.pdf
+*_фото/
+extracted_photos/
+
+# --- Налаштування редакторів коду ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Системні файли Windows та macOS ---
+Thumbs.db
+Desktop.ini
+.DS_Store
